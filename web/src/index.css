@@ -1,0 +1,83 @@
+@import '@fontsource/bebas-neue/400.css';
+@import '@fontsource/barlow-condensed/500.css';
+@import '@fontsource/barlow-condensed/600.css';
+@import '@fontsource/barlow-condensed/700.css';
+@import '@fontsource/barlow/400.css';
+@import '@fontsource/barlow/500.css';
+@import '@fontsource/barlow/600.css';
+@import '@fontsource/barlow/700.css';
+@import '@fontsource/jetbrains-mono/400.css';
+@import '@fontsource/jetbrains-mono/500.css';
+@import '@fontsource/jetbrains-mono/700.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #06140F;
+    color: #EAF2ED;
+    font-family: 'Barlow', Arial, sans-serif;
+    background-image:
+      radial-gradient(ellipse 80% 60% at 50% 0%, rgba(199, 255, 0, 0.05) 0%, transparent 65%),
+      linear-gradient(to right, rgba(31, 74, 56, 0.14) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(31, 74, 56, 0.14) 1px, transparent 1px);
+    background-size: 100% 100%, 40px 40px, 40px 40px;
+    min-height: 100vh;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #06140F;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #1F4A38;
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #2EE88A;
+  }
+}
+
+@keyframes hazardPulse {
+  0%, 100% {
+    opacity: 0.35;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.72;
+    transform: scale(1.08);
+  }
+}
+
+@keyframes routeDraw {
+  0% {
+    stroke-dashoffset: 240;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+.animate-hazard-pulse {
+  animation: hazardPulse 2.8s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.animate-route-draw {
+  stroke-dasharray: 12 6;
+  animation: routeDraw 1.2s ease-out 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-hazard-pulse,
+  .animate-route-draw,
+  .animate-pulse {
+    animation: none !important;
+  }
+}
