@@ -1,0 +1,79 @@
+{
+  "theme_version": "1.0.2",
+  "brand": "SANCTUARY OS",
+  "source_identity": "Operation: Doomsday poster - dark forest green, glowing neon lime portal, emerald atmosphere",
+  "colors": {
+    "background": "#06140F",
+    "backgroundElevated": "#091C14",
+    "panel": "#0E241B",
+    "panelRaised": "#103B2B",
+    "border": "#1F4A38",
+    "text": "#EAF2ED",
+    "textMuted": "#A8BFB3",
+    "textSubtle": "#759386",
+    "primaryLime": "#C7FF00",
+    "safe": "#2EE88A",
+    "warning": "#F59E0B",
+    "danger": "#FF2A4B",
+    "info": "#38BDF8",
+    "disabled": "#53665C"
+  },
+  "typography": {
+    "display": "Bebas Neue",
+    "heading": "Barlow Condensed",
+    "body": "Barlow",
+    "mono": "JetBrains Mono",
+    "fallback": "Arial, sans-serif"
+  },
+  "status": {
+    "safe": {
+      "label": "SAFE",
+      "color": "#2EE88A",
+      "icon": "check-circle"
+    },
+    "warning": {
+      "label": "WARNING",
+      "color": "#F59E0B",
+      "icon": "alert-triangle"
+    },
+    "dangerous": {
+      "label": "DANGEROUS",
+      "color": "#FF2A4B",
+      "icon": "alert-octagon"
+    },
+    "routine": {
+      "label": "ROUTINE",
+      "color": "#38BDF8"
+    },
+    "urgent": {
+      "label": "URGENT",
+      "color": "#F59E0B"
+    },
+    "immediate": {
+      "label": "IMMEDIATE",
+      "color": "#FF2A4B"
+    }
+  },
+  "layout": {
+    "desktopSidebarWidthPx": 228,
+    "topbarHeightPx": 64,
+    "panelRadiusPx": 10,
+    "borderWidthPx": 1,
+    "mapAspectRatio": "16:9",
+    "spacingUnitPx": 4
+  },
+  "motion": {
+    "respectReducedMotion": true,
+    "portalGlow": "subtle",
+    "hazardPropagation": "slow pulse along affected zone boundaries",
+    "routeUpdate": "brief path draw animation",
+    "avoidContinuousDecorativeAnimation": true
+  },
+  "rules": [
+    "Never communicate risk by colour alone; always include a text label and icon.",
+    "Neon lime is reserved for primary actions and emphasis, not long body text.",
+    "All text must maintain readable contrast on dark surfaces.",
+    "Use the same tokens in web and mobile; mobile is task-oriented, not a compressed desktop dashboard.",
+    "Bundle fonts locally; do not depend on remote font or image CDNs during the demo."
+  ]
+}

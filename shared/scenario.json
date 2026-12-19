@@ -1,0 +1,382 @@
+{
+  "schema_version": "1.0.2",
+  "scenario_id": "doomsday-metro-alpha",
+  "scenario_name": "Metro Sector Alpha",
+  "seed": 2026,
+  "map": {
+    "width": 1000,
+    "height": 640,
+    "coordinate_system": "svg_top_left_origin",
+    "units": "fictional_map_units"
+  },
+  "simulation": {
+    "tick_interval_ms": 5000,
+    "thresholds": {
+      "safe_max_exclusive": 0.35,
+      "warning_max_exclusive": 0.65
+    },
+    "step_coefficients": {
+      "self_hazard": 0.5,
+      "neighbour_hazard": 0.25,
+      "source_intensity": 0.12,
+      "disruption": 0.08,
+      "extra_hazard": 0.08,
+      "structural_instability": 0.05,
+      "mitigation": 0.18,
+      "source_decay": 0.85
+    },
+    "hazard_neighbour_policy": "Use all base road connections for hazard influence, even when a road is blocked for evacuation. Road closure affects travel only.",
+    "deterministic": true
+  },
+  "routing": {
+    "undirected_graph": true,
+    "risk_weight_danger": 2.5,
+    "risk_weight_warning": 1.0,
+    "sticky_factor": 0.75,
+    "dangerous_intermediate_nodes_forbidden": true,
+    "dangerous_origin_allowed_for_escape": true
+  },
+  "resources": {
+    "target_stock_per_occupant": {
+      "food": 2.0,
+      "energy": 1.5,
+      "medical": 1.0
+    },
+    "minimum_target_stock": {
+      "food": 10,
+      "energy": 10,
+      "medical": 10
+    },
+    "risk_weight_formula": "1 + p_dangerous at the shelter zone"
+  },
+  "zones": [
+    {
+      "id": "Z1",
+      "name": "Northgate Haven",
+      "x": 150,
+      "y": 120,
+      "population": 80,
+      "population_density": 0.3,
+      "hazard_intensity": 0.08,
+      "source_intensity": 0.02,
+      "neighbour_hazard_avg": 0.1,
+      "hazard_trend": 0.0,
+      "structural_stability": 0.95,
+      "disruption_level": 0.05,
+      "mitigation_level": 0.05,
+      "extra_hazard_intensity": 0.0
+    },
+    {
+      "id": "Z2",
+      "name": "Civic Plaza",
+      "x": 400,
+      "y": 140,
+      "population": 140,
+      "population_density": 0.5,
+      "hazard_intensity": 0.12,
+      "source_intensity": 0.02,
+      "neighbour_hazard_avg": 0.18,
+      "hazard_trend": 0.02,
+      "structural_stability": 0.9,
+      "disruption_level": 0.1,
+      "mitigation_level": 0.05,
+      "extra_hazard_intensity": 0.0
+    },
+    {
+      "id": "Z3",
+      "name": "Riverbend Crossing",
+      "x": 260,
+      "y": 320,
+      "population": 210,
+      "population_density": 0.65,
+      "hazard_intensity": 0.42,
+      "source_intensity": 0.1,
+      "neighbour_hazard_avg": 0.35,
+      "hazard_trend": 0.15,
+      "structural_stability": 0.72,
+      "disruption_level": 0.3,
+      "mitigation_level": 0.05,
+      "extra_hazard_intensity": 0.0
+    },
+    {
+      "id": "Z4",
+      "name": "Eastside Depot",
+      "x": 680,
+      "y": 180,
+      "population": 110,
+      "population_density": 0.4,
+      "hazard_intensity": 0.18,
+      "source_intensity": 0.02,
+      "neighbour_hazard_avg": 0.25,
+      "hazard_trend": 0.05,
+      "structural_stability": 0.88,
+      "disruption_level": 0.15,
+      "mitigation_level": 0.05,
+      "extra_hazard_intensity": 0.0
+    },
+    {
+      "id": "Z5",
+      "name": "Core Reactor Rift",
+      "x": 500,
+      "y": 400,
+      "population": 90,
+      "population_density": 0.7,
+      "hazard_intensity": 0.88,
+      "source_intensity": 0.85,
+      "neighbour_hazard_avg": 0.55,
+      "hazard_trend": 0.3,
+      "structural_stability": 0.25,
+      "disruption_level": 0.85,
+      "mitigation_level": 0.0,
+      "extra_hazard_intensity": 0.0
+    },
+    {
+      "id": "Z6",
+      "name": "West Docks",
+      "x": 140,
+      "y": 540,
+      "population": 180,
+      "population_density": 0.6,
+      "hazard_intensity": 0.48,
+      "source_intensity": 0.08,
+      "neighbour_hazard_avg": 0.45,
+      "hazard_trend": 0.18,
+      "structural_stability": 0.65,
+      "disruption_level": 0.4,
+      "mitigation_level": 0.05,
+      "extra_hazard_intensity": 0.0
+    },
+    {
+      "id": "Z7",
+      "name": "Southbridge Hub",
+      "x": 420,
+      "y": 620,
+      "population": 160,
+      "population_density": 0.55,
+      "hazard_intensity": 0.3,
+      "source_intensity": 0.04,
+      "neighbour_hazard_avg": 0.48,
+      "hazard_trend": 0.1,
+      "structural_stability": 0.78,
+      "disruption_level": 0.25,
+      "mitigation_level": 0.05,
+      "extra_hazard_intensity": 0.0
+    },
+    {
+      "id": "Z8",
+      "name": "Harbor Sanctuary",
+      "x": 800,
+      "y": 460,
+      "population": 100,
+      "population_density": 0.35,
+      "hazard_intensity": 0.1,
+      "source_intensity": 0.02,
+      "neighbour_hazard_avg": 0.2,
+      "hazard_trend": 0.0,
+      "structural_stability": 0.94,
+      "disruption_level": 0.08,
+      "mitigation_level": 0.05,
+      "extra_hazard_intensity": 0.0
+    },
+    {
+      "id": "Z9",
+      "name": "Old Rail Yard",
+      "x": 660,
+      "y": 600,
+      "population": 130,
+      "population_density": 0.45,
+      "hazard_intensity": 0.52,
+      "source_intensity": 0.08,
+      "neighbour_hazard_avg": 0.4,
+      "hazard_trend": 0.12,
+      "structural_stability": 0.6,
+      "disruption_level": 0.45,
+      "mitigation_level": 0.05,
+      "extra_hazard_intensity": 0.0
+    },
+    {
+      "id": "Z10",
+      "name": "Isolated Outpost",
+      "x": 920,
+      "y": 560,
+      "population": 45,
+      "population_density": 0.2,
+      "hazard_intensity": 0.6,
+      "source_intensity": 0.2,
+      "neighbour_hazard_avg": 0.52,
+      "hazard_trend": 0.2,
+      "structural_stability": 0.5,
+      "disruption_level": 0.7,
+      "mitigation_level": 0.0,
+      "extra_hazard_intensity": 0.0
+    }
+  ],
+  "roads": [
+    {
+      "id": "R1",
+      "from_zone_id": "Z1",
+      "to_zone_id": "Z2",
+      "distance_units": 12.0,
+      "is_blocked": false
+    },
+    {
+      "id": "R2",
+      "from_zone_id": "Z1",
+      "to_zone_id": "Z3",
+      "distance_units": 14.0,
+      "is_blocked": false
+    },
+    {
+      "id": "R3",
+      "from_zone_id": "Z2",
+      "to_zone_id": "Z3",
+      "distance_units": 11.0,
+      "is_blocked": false
+    },
+    {
+      "id": "R4",
+      "from_zone_id": "Z2",
+      "to_zone_id": "Z4",
+      "distance_units": 15.0,
+      "is_blocked": false
+    },
+    {
+      "id": "R5",
+      "from_zone_id": "Z3",
+      "to_zone_id": "Z5",
+      "distance_units": 13.0,
+      "is_blocked": false
+    },
+    {
+      "id": "R6",
+      "from_zone_id": "Z4",
+      "to_zone_id": "Z5",
+      "distance_units": 12.0,
+      "is_blocked": true
+    },
+    {
+      "id": "R7",
+      "from_zone_id": "Z4",
+      "to_zone_id": "Z8",
+      "distance_units": 16.0,
+      "is_blocked": false
+    },
+    {
+      "id": "R8",
+      "from_zone_id": "Z3",
+      "to_zone_id": "Z6",
+      "distance_units": 14.0,
+      "is_blocked": false
+    },
+    {
+      "id": "R9",
+      "from_zone_id": "Z6",
+      "to_zone_id": "Z7",
+      "distance_units": 15.0,
+      "is_blocked": false
+    },
+    {
+      "id": "R10",
+      "from_zone_id": "Z5",
+      "to_zone_id": "Z7",
+      "distance_units": 11.0,
+      "is_blocked": false
+    },
+    {
+      "id": "R11",
+      "from_zone_id": "Z7",
+      "to_zone_id": "Z9",
+      "distance_units": 13.0,
+      "is_blocked": false
+    },
+    {
+      "id": "R12",
+      "from_zone_id": "Z8",
+      "to_zone_id": "Z9",
+      "distance_units": 14.0,
+      "is_blocked": false
+    },
+    {
+      "id": "R13",
+      "from_zone_id": "Z9",
+      "to_zone_id": "Z10",
+      "distance_units": 10.0,
+      "is_blocked": true
+    }
+  ],
+  "shelters": [
+    {
+      "id": "SH1",
+      "name": "Sanctuary Alpha",
+      "zone_id": "Z1",
+      "capacity": 120,
+      "occupancy": 55,
+      "operational_status": "open",
+      "food_stock": 90,
+      "energy_stock": 80,
+      "medical_stock": 35
+    },
+    {
+      "id": "SH2",
+      "name": "Sanctuary Beta",
+      "zone_id": "Z4",
+      "capacity": 60,
+      "occupancy": 60,
+      "operational_status": "open",
+      "food_stock": 110,
+      "energy_stock": 90,
+      "medical_stock": 60
+    },
+    {
+      "id": "SH3",
+      "name": "Sanctuary Gamma",
+      "zone_id": "Z8",
+      "capacity": 100,
+      "occupancy": 40,
+      "operational_status": "open",
+      "food_stock": 50,
+      "energy_stock": 45,
+      "medical_stock": 20
+    }
+  ],
+  "depots": [
+    {
+      "id": "D1",
+      "name": "Central Relief Depot",
+      "food_stock": 200,
+      "energy_stock": 120,
+      "medical_stock": 80
+    }
+  ],
+  "initial_sos": [
+    {
+      "client_id": "seed-device-01",
+      "idempotency_key": "seed-sos-001",
+      "zone_id": "Z6",
+      "group_size": 15,
+      "injury_level": 2,
+      "mobility_limit": 1,
+      "supply_need": "medical",
+      "note": "Group near the west docks; minor injuries."
+    },
+    {
+      "client_id": "seed-device-02",
+      "idempotency_key": "seed-sos-002",
+      "zone_id": "Z9",
+      "group_size": 8,
+      "injury_level": 1,
+      "mobility_limit": 0,
+      "supply_need": "food",
+      "note": "Group needs food and a safe evacuation route."
+    }
+  ],
+  "initial_event_flags": {
+    "comms_blackout": false
+  },
+  "test_fixtures": {
+    "intentional_disconnected_zone": "Z10",
+    "intentional_blocked_bridge": "R13",
+    "intentional_full_shelter": "SH2",
+    "note": "These initial conditions are deliberate acceptance-test fixtures. The primary core network Z1-Z9 remains connected."
+  }
+}
