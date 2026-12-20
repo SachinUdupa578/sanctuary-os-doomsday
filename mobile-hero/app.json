@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "SANCTUARY OS Hero",
+    "slug": "sanctuary-os-hero",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#030f0c",
+      "resizeMode": "contain"
+    },
+    "android": {
+      "package": "com.sanctuaryos.hero"
+    },
+    "ios": {
+      "bundleIdentifier": "com.sanctuaryos.hero"
+    },
+    "plugins": [
+      "expo-asset"
+    ]
+  }
+}

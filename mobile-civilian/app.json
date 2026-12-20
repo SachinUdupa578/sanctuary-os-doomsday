@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "SANCTUARY OS Civilian",
+    "slug": "sanctuary-os-civilian",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#030f0c",
+      "resizeMode": "contain"
+    },
+    "android": {
+      "package": "com.sanctuaryos.civilian"
+    },
+    "ios": {
+      "bundleIdentifier": "com.sanctuaryos.civilian"
+    },
+    "plugins": [
+      "expo-asset"
+    ]
+  }
+}

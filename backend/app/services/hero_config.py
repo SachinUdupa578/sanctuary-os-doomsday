@@ -1,0 +1,140 @@
+from __future__ import annotations
+
+from typing import Any
+
+# One canonical data-driven roster. Add a hero here and it will flow through
+# assignment, REST metadata, briefing formatting, browser and mobile clients.
+HERO_CONFIG: tuple[dict[str, Any], ...] = (
+    {
+        "id": "tariq_zayn",
+        "name": "Magister Tariq Zayn",
+        "callsign": None,
+        "role": "Dimensional Strategist & Rift Specialist",
+        "voice_vibe": "Calm, measured, resonant, authoritative",
+        "gender": "Male",
+        "voice": {"name": "en-US-ChristopherNeural", "preferred_names": ("en-US-ChristopherNeural", "en-US-BrianNeural", "en-US-RogerNeural"), "gender": "Male", "label": "Christopher · US English", "rate": "-6%", "pitch": "-4Hz", "browser_rate": 0.92, "browser_pitch": 0.84},
+        "strengths": ("dimensional_strategy", "rift_specialist", "wormhole_repair", "inter_universe_portal"),
+        "resistances": ("VOID_RIFT",),
+        "carrying_capacity": 350,
+        "speed": 99,
+        "inter_universe": True,
+    },
+    {
+        "id": "elena_reyes",
+        "name": "Captain Elena Reyes",
+        "callsign": None,
+        "role": "Tactical Field Commander",
+        "voice_vibe": "Crisp, decisive, confident field officer",
+        "gender": "Female",
+        "voice": {"name": "en-US-AriaNeural", "preferred_names": ("en-US-AriaNeural", "en-US-EmmaNeural", "en-US-MichelleNeural"), "gender": "Female", "label": "Aria · US English", "rate": "+1%", "pitch": "+0Hz", "browser_rate": 1.02, "browser_pitch": 1.03},
+        "strengths": ("tactical_command", "civilian_extraction", "evacuation_coordination", "debris_defense"),
+        "resistances": ("ASTEROID_BARRAGE",),
+        "carrying_capacity": 500,
+        "speed": 91,
+        "inter_universe": False,
+    },
+    {
+        "id": "nadia_volkov",
+        "name": "Nadia Volkov",
+        "callsign": None,
+        "role": "Covert Intel & Stealth Operative",
+        "voice_vibe": "Cool, composed, low, analytical",
+        "gender": "Female",
+        "voice": {"name": "en-US-MichelleNeural", "preferred_names": ("en-US-MichelleNeural", "en-US-EmmaNeural", "en-US-AriaNeural"), "gender": "Female", "label": "Michelle · US English", "rate": "-4%", "pitch": "-4Hz", "browser_rate": 0.94, "browser_pitch": 0.88},
+        "strengths": ("covert_intelligence", "stealth_transit", "hazard_intelligence", "radiation_resistance"),
+        "resistances": ("RADIATION_FLARE",),
+        "carrying_capacity": 280,
+        "speed": 93,
+        "inter_universe": True,
+    },
+    {
+        "id": "sora_takahashi",
+        "name": "Sora Takahashi",
+        "callsign": None,
+        "role": "Urban Tech-Scout & Recon",
+        "voice_vibe": "Alert, energetic, brisk young recon specialist",
+        "gender": "Male",
+        "voice": {"name": "en-US-AndrewNeural", "preferred_names": ("en-US-AndrewNeural", "en-US-GuyNeural", "en-US-ChristopherNeural"), "gender": "Male", "label": "Andrew · US English", "rate": "+4%", "pitch": "+2Hz", "browser_rate": 1.06, "browser_pitch": 1.08},
+        "strengths": ("urban_recon", "rapid_route_mapping", "signal_analysis", "quantum_signal_shielding"),
+        "resistances": ("QUANTUM_STORM",),
+        "carrying_capacity": 250,
+        "speed": 98,
+        "inter_universe": False,
+    },
+    {
+        "id": "marcus_hale",
+        "name": "Director Marcus Hale",
+        "callsign": None,
+        "role": "Command Director",
+        "voice_vibe": "Deep, weathered, commanding veteran",
+        "gender": "Male",
+        "voice": {"name": "en-US-RogerNeural", "preferred_names": ("en-US-RogerNeural", "en-US-ChristopherNeural", "en-US-SteffanNeural"), "gender": "Male", "label": "Roger · US English", "rate": "-5%", "pitch": "-8Hz", "browser_rate": 0.88, "browser_pitch": 0.78},
+        "strengths": ("multi_unit_coordination", "resource_allocation", "crisis_command", "evacuation_coordination"),
+        "resistances": (),
+        "carrying_capacity": 600,
+        "speed": 78,
+        "inter_universe": True,
+    },
+    {
+        "id": "julian_mercer",
+        "name": "Julian Mercer (Callsign: Aegis)",
+        "callsign": "Aegis",
+        "role": "Tech-Armor Engineer",
+        "voice_vibe": "Sharp, confident, tech-savvy strategist",
+        "gender": "Male",
+        "voice": {"name": "en-US-BrianNeural", "preferred_names": ("en-US-BrianNeural", "en-US-EricNeural", "en-US-AndrewNeural"), "gender": "Male", "label": "Brian · US English", "rate": "+2%", "pitch": "+0Hz", "browser_rate": 1.02, "browser_pitch": 1.02},
+        "strengths": ("shielded_rescue_arks", "debris_defense", "structural_stabilization", "field_engineering"),
+        "resistances": ("ASTEROID_BARRAGE",),
+        "carrying_capacity": 600,
+        "speed": 90,
+        "inter_universe": False,
+    },
+    {
+        "id": "kaelen_voss",
+        "name": "Commander Kaelen Voss",
+        "callsign": None,
+        "role": "Storm & Breach Warrior",
+        "voice_vibe": "Deep, steady, gravelly, heroic",
+        "gender": "Male",
+        "voice": {"name": "en-AU-WilliamMultilingualNeural", "preferred_names": ("en-AU-WilliamMultilingualNeural", "en-US-RogerNeural", "en-US-ChristopherNeural"), "gender": "Male", "label": "William · Australian English", "rate": "-4%", "pitch": "-10Hz", "browser_rate": 0.9, "browser_pitch": 0.76},
+        "strengths": ("storm_immunity", "radiation_resistance", "breach_assault", "cosmic_storm_immunity"),
+        "resistances": ("QUANTUM_STORM", "RADIATION_FLARE"),
+        "carrying_capacity": 500,
+        "speed": 94,
+        "inter_universe": True,
+    },
+)
+
+HERO_CONFIG_BY_ID = {item["id"]: item for item in HERO_CONFIG}
+
+
+def public_hero_metadata(hero: Any) -> dict[str, Any]:
+    """Convert a live Hero to an API-safe, data-driven public profile."""
+    voice = dict(hero.voice_profile)
+    voice.pop("browser_rate", None)
+    voice.pop("browser_pitch", None)
+    return {
+        "id": hero.id,
+        "name": hero.name,
+        "callsign": hero.callsign,
+        "alias": hero.alias,
+        "role": hero.role,
+        "voice_vibe": hero.voice_vibe,
+        "gender": voice.get("gender", "Male"),
+        "voice_label": voice.get("label", "Neural English"),
+        "voice_profile": voice,
+        "browser_voice": {
+            "rate": hero.voice_profile.get("browser_rate", 1.0),
+            "pitch": hero.voice_profile.get("browser_pitch", 1.0),
+        },
+        "avatar_path": hero.avatar_path,
+        "portrait_key": hero.portrait_key,
+        "strengths": list(hero.strengths),
+        "resistances": list(hero.resistances),
+        "carrying_capacity": hero.carrying_capacity,
+        "speed": hero.speed,
+        "inter_universe": hero.inter_universe,
+        "active_task_count": hero.active_task_count,
+        "status": hero.status,
+        "current_mission_ids": list(hero.current_mission_ids),
+    }

@@ -1,0 +1,23 @@
+{
+  "name": "SANCTUARY OS \u00b7 Emerald / Obsidian / Amber Tactical Theme",
+  "source": "Original Sanctuary OS emerald-green, dark obsidian-green and amber-gold command interface",
+  "colors": {
+    "bgPrimary": "#030f0c",
+    "bgSurface": "#051712",
+    "accentPrimary": "#f0cc5c",
+    "accentSecondary": "#d9a738",
+    "dangerColor": "#ef4444",
+    "safeColor": "#34d399",
+    "warningColor": "#f59e0b",
+    "textPrimary": "#e6f4ee",
+    "textMuted": "#91aa9e",
+    "line": "rgba(47,111,87,.28)",
+    "glass": "rgba(5,23,18,.88)",
+    "glassStrong": "rgba(3,15,12,.97)"
+  },
+  "typography": {
+    "display": "Barlow Condensed, Rajdhani, Arial Narrow, sans-serif",
+    "body": "Inter, Segoe UI, sans-serif",
+    "telemetry": "IBM Plex Mono, Consolas, monospace"
+  }
+}

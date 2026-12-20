@@ -1,0 +1,10 @@
+{
+  "name": "SANCTUARY OS Command Network",
+  "short_name": "SANCTUARY",
+  "description": "Civilian evacuation and hero field operations",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#020308",
+  "theme_color": "#020308",
+  "orientation": "portrait-primary"
+}
